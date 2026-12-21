@@ -61,9 +61,9 @@ Output
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.55 s  
+**Runtime:** 0.50 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T12:16:33.084Z  
+**Submitted:** 2026-12-21T15:44:05.681Z  
 
 ```java
 import java.util.Scanner;
