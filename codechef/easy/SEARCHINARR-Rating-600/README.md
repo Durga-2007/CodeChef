@@ -58,9 +58,9 @@ NO
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.41 s  
+**Runtime:** 0.46 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T07:42:57.981Z  
+**Submitted:** 2026-12-24T16:56:36.829Z  
 
 ```java
 public static String solve(int N, int X, int[] A) {
