@@ -58,27 +58,23 @@ Happy
 **Language:** Java  
 **Runtime:** 0.26 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-22T12:31:17.127Z  
+**Submitted:** 2026-12-26T17:01:03.853Z  
 
 ```java
-
 import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-
-        int t = sc.nextInt();
+        Scanner scanner = new Scanner(System.in);
+        int t = scanner.nextInt();
 
         while (t-- > 0) {
-            String s = sc.next();
+            String s = scanner.next();
 
             int count = 0;
-            boolean happy = false;
+            boolean flag = false;
 
-            int i = 0;
-
-            while (i < s.length()) {
+            for (int i = 0; i < s.length(); i++) {
 
                 char ch = s.charAt(i);
 
@@ -88,21 +84,19 @@ public class Main {
                     count++;
 
                     if (count > 2) {
-                        happy = true;
+                        flag = true;
                         break;
                     }
-                }
-                else {
+
+                } else {
                     count = 0;
                 }
+            }
 
-                i++;
-            }
-            if (happy) {
-                System.out.println("Happy");
-            }
-            else {
-                System.out.println("Sad");
+            if (flag) {
+                System.out.println("HAPPY");
+            } else {
+                System.out.println("SAD");
             }
         }
     }
