@@ -44,38 +44,38 @@ The minimum difference can be achieved if we pick horses with skills 1 and 4 for
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0.48 s  
+**Runtime:** 0.36 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T16:54:15.592Z  
+**Submitted:** 2026-12-27T01:48:41.543Z  
 
 ```java
-import java.util.Scanner;
-import java.util.Arrays;
+
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
 
-        Scanner scanner = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
 
-        int t = scanner.nextInt();
+        int t = sc.nextInt();
 
         while (t-- > 0) {
 
-            int n = scanner.nextInt();
+            int n = sc.nextInt();
 
-            long[] s = new long[n];
+            int[] arr = new int[n];
 
             for (int i = 0; i < n; i++) {
-                s[i] = scanner.nextLong();
+                arr[i] = sc.nextInt();
             }
 
-            Arrays.sort(s);
-
-            long min = Long.MAX_VALUE;
+            Arrays.sort(arr);
+            
+            int min = Integer.MAX_VALUE;
 
             for (int i = 1; i < n; i++) {
 
-                long diff = s[i] - s[i - 1];
+                int diff = arr[i] - arr[i - 1];
 
                 if (diff < min) {
                     min = diff;
@@ -86,6 +86,7 @@ public class Main {
         }
     }
 }
+
 ```
 
 ---
