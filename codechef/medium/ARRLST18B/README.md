@@ -24,7 +24,7 @@ Capacity of Department 4: 20
 **Language:** Java  
 **Runtime:** 0.04 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-28T16:02:18.495Z  
+**Submitted:** 2026-12-29T13:48:16.172Z  
 
 ```java
 import java.util.ArrayList;
