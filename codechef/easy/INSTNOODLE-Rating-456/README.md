@@ -57,7 +57,7 @@ Each person orders one packet, so the maximum number of customers that can be se
 **Language:** Java  
 **Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-31T09:09:29.412Z  
+**Submitted:** 2026-12-31T09:12:03.019Z  
 
 ```java
 import java.util.*;
