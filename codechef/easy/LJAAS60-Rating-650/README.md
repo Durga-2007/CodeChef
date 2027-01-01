@@ -29,7 +29,7 @@ F
 **Language:** Java  
 **Runtime:** 0.08 s  
 **Memory:** N/A  
-**Submitted:** 2027-01-01T10:40:01.164Z  
+**Submitted:** 2027-01-01T10:41:27.484Z  
 
 ```java
 import java.util.Scanner;
